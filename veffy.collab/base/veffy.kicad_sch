@@ -12641,8 +12641,8 @@
 		(uuid "c14986a0-c882-464b-890b-b42a9ce4f9aa")
 	)
 	(rectangle
-		(start 326.0394 11.903)
-		(end 360.045 46.355)
+		(start 326.1999 11.9097)
+		(end 361.95 46.355)
 		(stroke
 			(width 0)
 			(type default)
@@ -12650,7 +12650,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "c2b70eb7-a5aa-4319-895e-d02a0b89bcb6")
+		(uuid "c7472f5e-e41c-42c5-89d4-44dbdc2588df")
 	)
 	(rectangle
 		(start 11.6083 12.0203)
@@ -12815,6 +12815,16 @@
 			)
 		)
 		(uuid "460381eb-04e2-480e-ba15-dc6730712514")
+	)
+	(text "Speaker Gain"
+		(exclude_from_sim no)
+		(at 354.0449 43.8219 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4705c2dd-a4e8-4e84-be50-46ecdbce8062")
 	)
 	(text "TX Driver"
 		(exclude_from_sim no)
@@ -13015,16 +13025,6 @@
 			)
 		)
 		(uuid "e2844cb9-47e9-493e-bb51-3a8f6b1cfd1d")
-	)
-	(text "Speaker Gain"
-		(exclude_from_sim no)
-		(at 352.9947 44.6158 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e502133a-c7bc-46b5-badc-69ec678f25ae")
 	)
 	(text "RF PLL"
 		(exclude_from_sim no)
@@ -16886,7 +16886,7 @@
 	)
 	(global_label "+5V"
 		(shape input)
-		(at 347.98 29.21 0)
+		(at 346.71 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16896,7 +16896,7 @@
 		)
 		(uuid "1042d698-70af-46a4-987f-82a7fcce1bbd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 354.8357 29.21 0)
+			(at 353.5657 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17822,7 @@
 	)
 	(global_label "AMP_IN+"
 		(shape input)
-		(at 347.98 20.32 0)
+		(at 346.71 22.86 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17832,7 +17832,7 @@
 		)
 		(uuid "3d1b8103-a661-4521-a243-17cb3046cf28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 359.2505 20.32 0)
+			(at 357.9805 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18230,7 +18230,7 @@
 	)
 	(global_label "SPK-"
 		(shape input)
-		(at 340.36 20.32 180)
+		(at 339.09 22.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -18240,7 +18240,7 @@
 		)
 		(uuid "56018fec-10c0-49ce-92d1-6a4fc443dbe4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.0529 20.32 0)
+			(at 330.7829 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19238,7 +19238,7 @@
 	)
 	(global_label "AMP_IN-"
 		(shape input)
-		(at 347.98 25.4 0)
+		(at 346.71 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19248,7 +19248,7 @@
 		)
 		(uuid "917b53ec-a7a0-4d3b-a5db-544e1d6d05b1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 359.2505 25.4 0)
+			(at 357.9805 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20246,7 +20246,7 @@
 	)
 	(global_label "SPK+"
 		(shape input)
-		(at 340.36 25.4 180)
+		(at 339.09 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -20256,7 +20256,7 @@
 		)
 		(uuid "cc0281c3-ceb9-4fdd-b736-1e67c597b8dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.0529 25.4 0)
+			(at 330.7829 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21254,7 +21254,7 @@
 	)
 	(global_label "BAT+"
 		(shape input)
-		(at 340.36 29.21 180)
+		(at 339.09 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -21264,7 +21264,7 @@
 		)
 		(uuid "f19f80a8-9add-4c7b-be9b-dc6965a1922e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.4762 29.21 0)
+			(at 331.2062 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22633,7 +22633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical_SMD_Pin1Right"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 16.51 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -27504,7 +27504,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 344.17 20.32 90)
+		(at 342.9 22.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27514,7 +27514,7 @@
 		(dnp no)
 		(uuid "2260454f-e959-4766-aac5-71b4589b6782")
 		(property "Reference" "R25"
-			(at 342.646 18.034 90)
+			(at 341.376 20.574 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27525,7 +27525,7 @@
 			)
 		)
 		(property "Value" "47K"
-			(at 342.392 20.32 90)
+			(at 341.122 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27536,7 +27536,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 344.17 22.098 90)
+			(at 342.9 24.638 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27547,7 +27547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 20.32 0)
+			(at 342.9 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27558,7 +27558,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 344.17 20.32 0)
+			(at 342.9 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60898,7 +60898,7 @@
 	)
 	(symbol
 		(lib_id "LCSC:1N5819HW")
-		(at 344.17 29.21 180)
+		(at 342.9 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -60908,7 +60908,7 @@
 		(dnp no)
 		(uuid "ec04cbd0-fcef-480e-a674-0cd841b7e239")
 		(property "Reference" "D11"
-			(at 344.424 35.052 0)
+			(at 342.9 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60918,7 +60918,7 @@
 			)
 		)
 		(property "Value" "1N5819HW"
-			(at 344.424 32.512 0)
+			(at 342.9 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60928,7 +60928,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60939,7 +60939,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407091538_DOWO-1N5819HW_C27636106.pdf"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60950,7 +60950,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60961,7 +60961,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60972,7 +60972,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60983,7 +60983,7 @@
 			)
 		)
 		(property "LCSC" "C27636106"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60994,7 +60994,7 @@
 			)
 		)
 		(property "MPN" "1N5819HW"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61005,7 +61005,7 @@
 			)
 		)
 		(property "Manufacturer" "DOWO"
-			(at 344.17 29.21 0)
+			(at 342.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62193,7 +62193,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 344.17 25.4 90)
+		(at 342.9 27.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -62203,7 +62203,7 @@
 		(dnp no)
 		(uuid "f4c153f4-c740-4f5d-bf95-f2827c04c67c")
 		(property "Reference" "R24"
-			(at 342.646 23.114 90)
+			(at 341.376 25.654 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62214,7 +62214,7 @@
 			)
 		)
 		(property "Value" "47K"
-			(at 342.392 25.4 90)
+			(at 341.122 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -62225,7 +62225,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 344.17 27.178 90)
+			(at 342.9 29.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62236,7 +62236,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 25.4 0)
+			(at 342.9 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62247,7 +62247,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 344.17 25.4 0)
+			(at 342.9 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63130,7 +63130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 186.9948 160.02 0)
 			(hide yes)
 			(show_name no)
