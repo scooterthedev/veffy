@@ -1,0 +1,41 @@
+{
+  "docs": [
+    {
+      "docId": "e3d0e411-bf67-4d64-987e-4e48a04bdf89",
+      "docType": "kicad_pcb",
+      "path": "_autosave-veffy.kicad_pcb"
+    },
+    {
+      "docId": "bdda5cec-7b0b-4119-bc7a-c4406880f400",
+      "docType": "lib_table",
+      "path": "sym-lib-table"
+    },
+    {
+      "docId": "f9ab6aa9-db59-4a00-8dc4-99452ed000ea",
+      "docType": "kicad_pcb",
+      "path": "veffy.kicad_pcb"
+    },
+    {
+      "docId": "d3ed4996-a8ca-4f5b-b8d3-74b7a17dc77c",
+      "docType": "other",
+      "path": "veffy.kicad_prl"
+    },
+    {
+      "docId": "31962dcb-da24-4256-a3e8-4e6235ae9d6d",
+      "docType": "kicad_pro",
+      "path": "veffy.kicad_pro"
+    },
+    {
+      "docId": "ff27c868-4593-4c71-af7c-3e1027e71c67",
+      "docType": "kicad_sch",
+      "path": "veffy.kicad_sch"
+    },
+    {
+      "docId": "2e912372-a2b5-427e-af47-a84673a1b097",
+      "docType": "symbol_lib",
+      "path": "veffy.kicad_sym"
+    }
+  ],
+  "ownerId": 52,
+  "projectId": "00e2cce1-1300-43f2-aac7-e5200ce084a9"
+}
