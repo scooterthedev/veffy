@@ -5020,231 +5020,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Microphone_Crystal"
-			(pin_names
-				(offset 0.0254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "MK"
-				(at -3.81 1.143 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "Microphone_Crystal"
-				(at -3.81 -0.762 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.27 -1.778 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 2.54 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Crystal microphone"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "microphone crystal"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Microphone_Crystal_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.508)
-					(end 1.27 -0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 1.016) (xy 0.762 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.016) (xy 0.762 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.016) (xy 0 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.016) (xy 0 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 3.81) (xy 0.762 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 4.064) (xy 0.508 3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Microphone_Crystal_1_1"
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -9941,7 +9716,7 @@
 			(symbol "SA612AN_01_112_1_1")
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
+		(symbol "Switch:SW_MEC_5G"
 			(pin_numbers
 				(hide yes)
 			)
@@ -9965,7 +9740,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_Push"
+			(property "Value" "SW_MEC_5G"
 				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9986,7 +9761,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9997,7 +9772,7 @@
 					)
 				)
 			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" "MEC 5G single pole normally-open tactile switch"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10019,7 +9794,18 @@
 					)
 				)
 			)
-			(symbol "SW_Push_0_1"
+			(property "ki_fp_filters" "SW*MEC*5G*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_MEC_5G_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -10069,7 +9855,7 @@
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
-					(name "1"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10087,7 +9873,28 @@
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
-					(name "2"
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_MEC_5G_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10102,8 +9909,26 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
-			(symbol "SW_Push_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Switch:SW_SPDT"
@@ -12816,6 +12641,18 @@
 		(uuid "c14986a0-c882-464b-890b-b42a9ce4f9aa")
 	)
 	(rectangle
+		(start 326.0394 11.903)
+		(end 360.045 46.355)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c2b70eb7-a5aa-4319-895e-d02a0b89bcb6")
+	)
+	(rectangle
 		(start 11.6083 12.0203)
 		(end 76.508 133.096)
 		(stroke
@@ -13179,6 +13016,16 @@
 		)
 		(uuid "e2844cb9-47e9-493e-bb51-3a8f6b1cfd1d")
 	)
+	(text "Speaker Gain"
+		(exclude_from_sim no)
+		(at 352.9947 44.6158 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e502133a-c7bc-46b5-badc-69ec678f25ae")
+	)
 	(text "RF PLL"
 		(exclude_from_sim no)
 		(at 162.2303 59.182 0)
@@ -13498,6 +13345,12 @@
 		(uuid "4b9464b0-7b96-42a1-945a-bac9cb26ad15")
 	)
 	(junction
+		(at 187.96 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d51fc58-b6d0-4c52-b025-e1c988b5b11a")
+	)
+	(junction
 		(at 100.33 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13520,12 +13373,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "511f3a7d-d2ed-457f-ac5d-f46bedbf693c")
-	)
-	(junction
-		(at 185.42 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "51670272-d767-48fe-b449-59f915d14a0d")
 	)
 	(junction
 		(at 241.3 120.65)
@@ -13556,6 +13403,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57bba8e6-fac1-40a8-95b2-49b9ee50f9b0")
+	)
+	(junction
+		(at 29.21 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5887f182-224b-4319-8a41-643dd49ad1bc")
 	)
 	(junction
 		(at 123.19 242.57)
@@ -13726,6 +13579,12 @@
 		(uuid "95a98afe-e977-405d-ade0-c0b41c01d157")
 	)
 	(junction
+		(at 306.07 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95b82a6e-bbc4-489b-9ca7-cbcf2eaa4597")
+	)
+	(junction
 		(at 151.13 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13886,6 +13745,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc7c2a37-afc0-41de-9b03-79f1c2ba046c")
+	)
+	(junction
+		(at 185.42 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcc28a2f-5782-4f4c-bd69-c330a045e11c")
 	)
 	(junction
 		(at 299.72 182.88)
@@ -14072,10 +13937,6 @@
 	(no_connect
 		(at 111.76 127)
 		(uuid "dc1b7961-39fe-428b-bb7d-e8c7a68ec19b")
-	)
-	(no_connect
-		(at 31.75 66.04)
-		(uuid "e508b4c3-d7f6-45e5-9ba1-d45638aa3027")
 	)
 	(no_connect
 		(at 247.65 82.55)
@@ -14484,6 +14345,16 @@
 			(type default)
 		)
 		(uuid "25b98c28-3097-4cec-b310-eaef2d7d0098")
+	)
+	(wire
+		(pts
+			(xy 29.21 119.38) (xy 31.75 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26700b6f-9a05-4bb0-8b0a-44cb0a145145")
 	)
 	(wire
 		(pts
@@ -15827,6 +15698,16 @@
 	)
 	(wire
 		(pts
+			(xy 302.26 115.57) (xy 306.07 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9fbb4e6-f754-4d84-a352-5247018f7cf3")
+	)
+	(wire
+		(pts
 			(xy 389.89 231.14) (xy 396.24 231.14)
 		)
 		(stroke
@@ -16317,6 +16198,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 160.02) (xy 187.96 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df1ce4fd-20a0-4103-841c-bacecdd3f3fc")
+	)
+	(wire
+		(pts
 			(xy 346.71 180.34) (xy 355.6 180.34)
 		)
 		(stroke
@@ -16637,7 +16528,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 119.38) (xy 31.75 119.38)
+			(xy 19.05 119.38) (xy 29.21 119.38)
 		)
 		(stroke
 			(width 0)
@@ -16704,6 +16595,30 @@
 			(type default)
 		)
 		(uuid "ffbe53c7-9222-4b4e-8a5c-56ef2806a1c3")
+	)
+	(global_label "SPK+"
+		(shape input)
+		(at 215.9 124.46 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "021140fe-6674-4411-9b17-5c1ab6604983")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 116.1529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "HISS"
 		(shape input)
@@ -16958,6 +16873,30 @@
 		(uuid "0f509fe2-7c72-4809-958d-cf4fe44ab42c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 256.54 149.8986 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 347.98 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1042d698-70af-46a4-987f-82a7fcce1bbd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 354.8357 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17497,6 +17436,30 @@
 			)
 		)
 	)
+	(global_label "FSEL"
+		(shape input)
+		(at 31.75 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c98ec38-1b0c-41d7-ae05-a225ebd69549")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.2896 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PLL_LOCK"
 		(shape input)
 		(at 115.57 43.18 0)
@@ -17857,6 +17820,30 @@
 			)
 		)
 	)
+	(global_label "AMP_IN+"
+		(shape input)
+		(at 347.98 20.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d1b8103-a661-4521-a243-17cb3046cf28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 359.2505 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PA_INT"
 		(shape input)
 		(at 241.3 162.56 180)
@@ -18206,6 +18193,54 @@
 		(uuid "5432063c-e557-4a61-8555-21ab2fde6d7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 12.4362 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "FSEL"
+		(shape input)
+		(at 217.17 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "55438877-6eba-4685-8c4b-3c24341dbd5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.7096 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SPK-"
+		(shape input)
+		(at 340.36 20.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "56018fec-10c0-49ce-92d1-6a4fc443dbe4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.0529 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18889,6 +18924,30 @@
 			)
 		)
 	)
+	(global_label "AMP_IN+"
+		(shape input)
+		(at 194.31 121.92 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c602f11-1122-424b-8fc5-28e41caae796")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.31 133.1905 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "IF_OUT"
 		(shape input)
 		(at 91.44 125.73 180)
@@ -19177,6 +19236,30 @@
 			)
 		)
 	)
+	(global_label "AMP_IN-"
+		(shape input)
+		(at 347.98 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "917b53ec-a7a0-4d3b-a5db-544e1d6d05b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 359.2505 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "VTUNE_IN"
 		(shape input)
 		(at 130.81 154.94 270)
@@ -19190,6 +19273,30 @@
 		(uuid "91d41596-97fa-4225-b5df-4af178d43647")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 130.81 166.6943 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SPK-"
+		(shape input)
+		(at 215.9 129.54 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93eb9f0e-344a-423b-8445-28f5065a5598")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 137.8471 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19286,6 +19393,30 @@
 		(uuid "960b441d-eb8e-4ff8-b761-c24324fa872d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 20.6006 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MIC_3V"
+		(shape input)
+		(at 241.3 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9680f057-55df-4f88-bc13-b7a87e836ddf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.7229 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19582,6 +19713,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "MIC_3V"
+		(shape input)
+		(at 185.42 160.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b2c51fe1-9e20-4d65-9135-26ff46ec2681")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.8429 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -20078,6 +20233,30 @@
 		(uuid "cb825118-5d7c-4209-adf9-be4dbf779413")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 223.1957 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SPK+"
+		(shape input)
+		(at 340.36 25.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cc0281c3-ceb9-4fdd-b736-1e67c597b8dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.0529 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20665,6 +20844,30 @@
 			)
 		)
 	)
+	(global_label "AMP_IN-"
+		(shape input)
+		(at 194.31 119.38 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df71e263-444a-46e1-b352-e003d8af471e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.31 108.1095 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TX_EN"
 		(shape input)
 		(at 30.48 144.78 270)
@@ -21049,6 +21252,30 @@
 			)
 		)
 	)
+	(global_label "BAT+"
+		(shape input)
+		(at 340.36 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f19f80a8-9add-4c7b-be9b-dc6965a1922e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.4762 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PA_VCC"
 		(shape input)
 		(at 236.22 237.49 180)
@@ -21379,7 +21606,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 177.8 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21390,7 +21617,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 177.8 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21401,7 +21628,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 177.8 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21971,7 +22198,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 124.46 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21982,7 +22209,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 124.46 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21993,7 +22220,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 124.46 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22120,7 +22347,7 @@
 				)
 			)
 		)
-		(property "Value" "0603CS-33NXJLW"
+		(property "Value" "33nH"
 			(at 166.878 260.604 90)
 			(hide yes)
 			(show_name no)
@@ -22131,7 +22358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 172.72 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -22245,7 +22472,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 271.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -22256,7 +22483,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 271.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -22267,7 +22494,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 271.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -22606,7 +22833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 280.67 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -22617,7 +22844,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 280.67 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -22628,7 +22855,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 280.67 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -22720,7 +22947,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 43.18 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -22731,7 +22958,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 43.18 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -22742,7 +22969,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 43.18 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -23469,7 +23696,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 176.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -23480,7 +23707,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 176.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -23491,7 +23718,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 176.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -23979,7 +24206,7 @@
 				)
 			)
 		)
-		(property "Value" "SA612AN/01_112"
+		(property "Value" "SA602AD"
 			(at 129.54 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23989,7 +24216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT97-1_NXP"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 91.44 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -24656,7 +24883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LCSC:SC-79_L1.2-W0.8-LS1.6-RD"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 119.38 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -24725,7 +24952,7 @@
 				)
 			)
 		)
-		(property "Value" "Resonator"
+		(property "Value" "LT10.7MA5"
 			(at 143.51 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -25126,7 +25353,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 295.91 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -25137,7 +25364,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 295.91 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -25148,7 +25375,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 295.91 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -25317,7 +25544,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 384.81 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -25328,7 +25555,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 384.81 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -25339,7 +25566,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 384.81 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -25366,7 +25593,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Switch:SW_MEC_5G")
 		(at 19.05 114.3 270)
 		(unit 1)
 		(body_style 1)
@@ -25410,7 +25637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
 			(at 24.13 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -25421,7 +25648,7 @@
 				)
 			)
 		)
-		(property "Description" "RST"
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
 			(at 19.05 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -25437,6 +25664,12 @@
 		)
 		(pin "2"
 			(uuid "9ba0c1eb-bec1-459d-845b-236fee2a263d")
+		)
+		(pin "3"
+			(uuid "1b6a8f1e-49f5-45c7-bbc5-e862fcf688bd")
+		)
+		(pin "4"
+			(uuid "fcda15b1-245d-4b8c-8995-4b871dc9b483")
 		)
 		(instances
 			(project "veffy"
@@ -25469,7 +25702,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150pF"
+		(property "Value" "130pF, C0G"
 			(at 121.92 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25513,7 +25746,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1594"
+		(property "LCSC" ""
 			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -25524,7 +25757,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603B151K500NT"
+		(property "MPN" ""
 			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -25535,7 +25768,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" ""
 			(at 120.65 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -25988,7 +26221,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "24pF"
+		(property "Value" "22pF"
 			(at 178.308 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26184,7 +26417,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5-30pF"
+		(property "Value" "8-30pF"
 			(at 123.4652 121.8827 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26195,7 +26428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_Trimmer_Murata_TZB4-A"
 			(at 125.73 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -26832,7 +27065,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 349.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -26843,7 +27076,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 349.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -26854,7 +27087,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 349.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -26945,7 +27178,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 388.62 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -26956,7 +27189,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 388.62 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -26967,7 +27200,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 388.62 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -27129,7 +27362,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 160.02 248.666 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27264,6 +27497,87 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "C125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 344.17 20.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2260454f-e959-4766-aac5-71b4589b6782")
+		(property "Reference" "R25"
+			(at 342.646 18.034 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47K"
+			(at 342.392 20.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 344.17 22.098 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 344.17 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 344.17 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a977717a-d052-4964-b649-b2bdce9ade5f")
+		)
+		(pin "2"
+			(uuid "4981d432-3c83-4498-86c7-6802496f1a8e")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -27494,7 +27808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical_SMD_Pin1Right"
+		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal"
 			(at 111.76 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -27945,7 +28259,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 182.88 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -27956,7 +28270,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 182.88 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -27967,7 +28281,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 182.88 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -28422,7 +28736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Switch:SW_MEC_5G")
 		(at 131.5823 188.1058 90)
 		(unit 1)
 		(body_style 1)
@@ -28466,7 +28780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
 			(at 126.5023 188.1058 0)
 			(hide yes)
 			(show_name no)
@@ -28477,7 +28791,7 @@
 				)
 			)
 		)
-		(property "Description" "PTT"
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
 			(at 131.5823 188.1058 0)
 			(hide yes)
 			(show_name no)
@@ -28493,6 +28807,12 @@
 		)
 		(pin "2"
 			(uuid "4dfe37cb-8f8c-435f-916c-3d983f880734")
+		)
+		(pin "3"
+			(uuid "ea34e71a-6607-4a64-aa5f-60f5b0753efb")
+		)
+		(pin "4"
+			(uuid "379d07f7-af27-4fec-908c-562f8afec74f")
 		)
 		(instances
 			(project "veffy"
@@ -28525,7 +28845,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5pF"
+		(property "Value" "3.3pF"
 			(at 188.722 72.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28569,7 +28889,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1673"
+		(property "LCSC" ""
 			(at 181.61 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -28580,7 +28900,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603CG5R0C500NT"
+		(property "MPN" ""
 			(at 181.61 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -28591,7 +28911,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" ""
 			(at 181.61 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -28849,7 +29169,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -28860,7 +29180,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -28871,7 +29191,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -29052,6 +29372,86 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 302.26 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bd08ec6-1adb-4acf-ada0-d09ea39c7c37")
+		(property "Reference" "#PWR0182"
+			(at 302.26 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 302.2599 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 302.26 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 302.26 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 302.26 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b24349fd-a8df-4cda-8bc5-9d538b00c1f7")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "#PWR0182")
 					(unit 1)
 				)
 			)
@@ -29291,85 +29691,6 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "C107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 217.17 87.63 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2d0b9ed3-19ae-4e2b-ac79-b89a55fcbfb8")
-		(property "Reference" "#PWR070"
-			(at 210.82 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "79a190e0-fa35-4993-a07a-e8eb74d3138e")
-		)
-		(instances
-			(project "veffy"
-				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
-					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -30748,7 +31069,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 196.85 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -30759,7 +31080,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 196.85 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -30770,7 +31091,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 196.85 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -31691,7 +32012,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 320.04 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31702,7 +32023,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 320.04 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31713,7 +32034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 320.04 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31875,7 +32196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 177.038 245.872 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32087,6 +32408,86 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "#PWR0141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 180.34 152.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "397d52ce-7b52-4b28-ba55-e31434103bbe")
+		(property "Reference" "MK1"
+			(at 180.3766 146.9977 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "POM-2244P-C3310-2-R"
+			(at 180.34 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Sensor_Audio:POM-2244P-C3310-2-R"
+			(at 180.34 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 180.34 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2ccc028-c2eb-4d50-b923-8c39092f42d1")
+		)
+		(pin "2"
+			(uuid "3bb8f460-b689-4373-a392-dbf4d58d8735")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "MK1")
 					(unit 1)
 				)
 			)
@@ -32432,7 +32833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 130.81 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -32443,7 +32844,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 130.81 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -32454,7 +32855,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 130.81 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -32761,7 +33162,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "68pF"
+		(property "Value" "27pF"
 			(at 182.88 100.584 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32805,7 +33206,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 181.61 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -32816,7 +33217,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 181.61 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -32827,7 +33228,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 181.61 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33236,7 +33637,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 359.41 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -33247,7 +33648,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 359.41 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -33258,7 +33659,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 359.41 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -33544,7 +33945,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 295.5461 23.5404 0)
 			(hide yes)
 			(show_name no)
@@ -33555,7 +33956,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 295.5461 23.5404 0)
 			(hide yes)
 			(show_name no)
@@ -33566,7 +33967,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 295.5461 23.5404 0)
 			(hide yes)
 			(show_name no)
@@ -33614,7 +34015,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24pF"
+		(property "Value" "22pF"
 			(at 151.892 245.618 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33658,7 +34059,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 151.13 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -33669,7 +34070,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 151.13 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -33680,7 +34081,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 151.13 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -33891,6 +34292,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 187.96 167.64 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45c4fa64-6bf9-4d9b-8632-49cfd8fb9f81")
+		(property "Reference" "#PWR0183"
+			(at 181.61 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 167.6401 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 187.96 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e880b6f-7b39-4f59-bb09-a5e38199e940")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "#PWR0183")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 388.62 157.48 180)
 		(unit 1)
@@ -33955,7 +34436,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -33966,7 +34447,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -33977,7 +34458,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -34365,6 +34846,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 29.21 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4831b2da-3c0b-4bee-8c42-b7d521f849da")
+		(property "Reference" "C140"
+			(at 31.75 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 31.496 124.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 30.1752 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dde5d298-13cc-4fdf-a6a2-d08612cdba52")
+		)
+		(pin "1"
+			(uuid "a215737b-8c8d-4ab5-bc10-e0701efe0462")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "C140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 166.37 129.54 0)
 		(unit 1)
@@ -34705,7 +35300,7 @@
 				)
 			)
 		)
-		(property "Value" "26 MHz"
+		(property "Value" "1T026000VX"
 			(at 200.66 185.3498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34715,7 +35310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LCSC:OSC-SMD_4P-L2.0-W1.6-BL_EPSON_TG-5006CJ-19H"
+		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
 			(at 190.5 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -34949,7 +35544,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 190.246 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35573,7 +36168,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 273.05 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -35584,7 +36179,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 273.05 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -35595,7 +36190,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 273.05 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -36346,6 +36941,7 @@
 		)
 		(property "Value" "GND"
 			(at 213.36 82.5499 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36433,7 +37029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 147.32 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -36707,7 +37303,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 152.4 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -36718,7 +37314,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 152.4 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -36729,7 +37325,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 152.4 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -37974,7 +38570,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 232.41 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -37985,7 +38581,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 232.41 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -37996,7 +38592,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 232.41 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -38439,7 +39035,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 320.04 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -38450,7 +39046,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 320.04 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -38461,7 +39057,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 320.04 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -38576,28 +39172,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "65917ab7-2345-4c0b-b228-acd64a4423ce")
 		(property "Reference" "U6"
-			(at 293.37 120.6499 90)
+			(at 294.64 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "TLV9062IDSGR"
-			(at 293.37 123.1899 90)
+			(at 297.18 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP1.05x1.75mm"
@@ -38793,7 +39388,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33nH"
+		(property "Value" "LQW18AN33NG00D"
 			(at 102.87 151.638 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38874,7 +39469,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 185.166 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40056,7 +40651,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 171.45 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -40067,7 +40662,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 171.45 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -40078,7 +40673,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 171.45 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -40099,6 +40694,118 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 191.77 160.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "702a500a-f739-4f30-8cc5-da2605b301b2")
+		(property "Reference" "R76"
+			(at 191.516 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 191.77 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 191.77 158.242 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a55e34fd-4c47-4432-bacc-3b0511dbf61e")
+		)
+		(pin "2"
+			(uuid "8814d083-b5fd-4a2d-ac03-db3384f09357")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -40186,7 +40893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Switch:SW_MEC_5G")
 		(at 133.3672 204.8993 90)
 		(unit 1)
 		(body_style 1)
@@ -40230,7 +40937,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
 			(at 128.2872 204.8993 0)
 			(hide yes)
 			(show_name no)
@@ -40241,7 +40948,7 @@
 				)
 			)
 		)
-		(property "Description" "PTT"
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
 			(at 133.3672 204.8993 0)
 			(hide yes)
 			(show_name no)
@@ -40257,6 +40964,12 @@
 		)
 		(pin "2"
 			(uuid "31c10f32-ab25-4e6f-9388-34b178d42d3d")
+		)
+		(pin "3"
+			(uuid "05b61320-afb4-4b76-bc67-42402d3d32bf")
+		)
+		(pin "4"
+			(uuid "4d319a47-d9d8-4a38-8449-83caebac5697")
 		)
 		(instances
 			(project "veffy"
@@ -40289,7 +41002,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220pF"
+		(property "Value" "100pF"
 			(at 189.484 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40333,7 +41046,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -40344,7 +41057,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -40355,7 +41068,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -40412,7 +41125,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 176.53 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -40891,7 +41604,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 353.06 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -40902,7 +41615,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 353.06 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -40913,7 +41626,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 353.06 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -41719,7 +42432,7 @@
 				)
 			)
 		)
-		(property "Value" "Resonator"
+		(property "Value" "LT10.7MA5"
 			(at 275.844 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -42084,7 +42797,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 182.88 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -42095,7 +42808,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 182.88 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -42106,7 +42819,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 182.88 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -42766,7 +43479,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 83.82 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -42777,7 +43490,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 83.82 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -42788,7 +43501,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 83.82 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -43309,7 +44022,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 349.25 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -43320,7 +44033,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 349.25 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -43331,7 +44044,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 349.25 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -43521,6 +44234,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 311.15 63.5 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43530,7 +44244,7 @@
 		(dnp no)
 		(uuid "85707f6e-52a4-43a7-bf00-df2a227ee1f4")
 		(property "Reference" "RV1"
-			(at 308.864 61.468 90)
+			(at 308.864 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43540,8 +44254,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22K"
-			(at 311.15 61.468 90)
+		(property "Value" "20K"
+			(at 311.15 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43908,88 +44622,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Microphone_Crystal")
-		(at 180.34 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "87e868e5-2ae8-404b-bdb7-f661ec5750b2")
-		(property "Reference" "MK1"
-			(at 172.974 156.464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MIC_IN"
-			(at 172.974 159.004 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_Elec_6.3x5.4"
-			(at 178.562 153.67 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C530195.pdf"
-			(at 182.88 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "INGHAi GMI6050U-48DB"
-			(at 180.34 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07d16feb-e9d0-4235-ab86-ed5ccd6966a6")
-		)
-		(pin "2"
-			(uuid "854fc978-0177-4aab-834c-3a79466b8bfe")
-		)
-		(instances
-			(project "veffy"
-				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
-					(reference "MK1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 228.6 16.51 90)
 		(unit 1)
@@ -44134,7 +44766,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 384.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -44145,7 +44777,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 384.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -44156,7 +44788,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 384.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -44522,7 +45154,7 @@
 				)
 			)
 		)
-		(property "Value" "0603CS-33NXJLW"
+		(property "Value" "33nH"
 			(at 185.928 238.252 90)
 			(hide yes)
 			(show_name no)
@@ -44533,7 +45165,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 189.23 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -44922,7 +45554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24pF"
+		(property "Value" "22pF"
 			(at 178.308 252.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44966,7 +45598,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 176.53 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -44977,7 +45609,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 176.53 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -44988,7 +45620,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 176.53 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -45168,6 +45800,120 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "#PWR0175")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 302.26 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90549343-8c14-4b2e-952a-a8a289d03882")
+		(property "Reference" "C141"
+			(at 304.8 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 304.546 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 303.2252 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 302.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 302.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 302.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 302.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 302.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a6e68321-be75-4be0-8e22-d2067ec40fe0")
+		)
+		(pin "1"
+			(uuid "cbd8becd-b2f1-4686-a816-301a4e280e92")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "C141")
 					(unit 1)
 				)
 			)
@@ -45724,7 +46470,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 384.81 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -45735,7 +46481,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 384.81 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -45746,7 +46492,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 384.81 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -46111,7 +46857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 389.89 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -46122,7 +46868,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 389.89 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -46133,7 +46879,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 389.89 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -46428,7 +47174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 176.53 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -46588,7 +47334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
 			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -46747,7 +47493,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 173.99 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -46947,85 +47693,6 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 175.26 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9fbf4044-990c-4689-9be6-1d35841353bf")
-		(property "Reference" "#PWR044"
-			(at 168.91 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.18 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de9b5613-3417-4324-aa77-7b272aeb7b82")
-		)
-		(instances
-			(project "veffy"
-				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -47737,7 +48404,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 346.71 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -47748,7 +48415,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 346.71 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -47759,7 +48426,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 346.71 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -48474,7 +49141,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 305.7061 32.4304 0)
 			(hide yes)
 			(show_name no)
@@ -48485,7 +49152,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 305.7061 32.4304 0)
 			(hide yes)
 			(show_name no)
@@ -48496,7 +49163,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 305.7061 32.4304 0)
 			(hide yes)
 			(show_name no)
@@ -48745,7 +49412,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 381 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -48756,7 +49423,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 381 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -48767,7 +49434,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 381 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -49016,7 +49683,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 335.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -49027,7 +49694,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 335.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -49038,7 +49705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 335.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -49525,7 +50192,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 331.47 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -49536,7 +50203,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 331.47 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -49547,7 +50214,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 331.47 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -49752,7 +50419,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 217.17 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49875,7 +50542,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 345.44 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -49886,7 +50553,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 345.44 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -49897,7 +50564,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 345.44 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -50201,6 +50868,86 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 185.42 149.86 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b56dd8f1-40db-4336-acbc-a8db5214637e")
+		(property "Reference" "#PWR0181"
+			(at 185.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.4199 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e66a5852-c2f0-4b9e-aeb3-ac01adfabbdf")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "#PWR0181")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 58.42 171.45 0)
 		(unit 1)
 		(body_style 1)
@@ -50469,7 +51216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "LCSC:L_Coilcraft_1812SMS"
 			(at 208.28 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -50663,7 +51410,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 17.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -50674,7 +51421,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 17.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -50685,7 +51432,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 17.78 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -51051,7 +51798,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 384.81 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -51062,7 +51809,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 384.81 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -51073,7 +51820,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 384.81 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -51268,7 +52015,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Switch:SW_MEC_5G")
 		(at 15.24 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -51312,7 +52059,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
 			(at 15.24 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -51323,7 +52070,7 @@
 				)
 			)
 		)
-		(property "Description" "PTT"
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
 			(at 15.24 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -51339,6 +52086,12 @@
 		)
 		(pin "2"
 			(uuid "22cb0488-bf12-43d9-ab8a-8e740eb7ebc2")
+		)
+		(pin "3"
+			(uuid "83ad92c9-58c5-4ea9-b422-5fd0176e327b")
+		)
+		(pin "4"
+			(uuid "b5097a13-c1a2-4500-8c78-efd93b16bd9a")
 		)
 		(instances
 			(project "veffy"
@@ -51371,7 +52124,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 199.39 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51895,7 +52648,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 41.91 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -51906,7 +52659,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 41.91 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -51917,7 +52670,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 41.91 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -52112,7 +52865,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 91.44 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -52123,7 +52876,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 91.44 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -52134,7 +52887,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 91.44 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -52224,7 +52977,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 327.66 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -52235,7 +52988,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 327.66 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -52246,7 +52999,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 327.66 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -53756,7 +54509,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 378.46 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -53767,7 +54520,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 378.46 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -53778,7 +54531,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 378.46 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -54596,7 +55349,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 340.36 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -54607,7 +55360,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 340.36 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -54618,7 +55371,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 340.36 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -55143,7 +55896,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20pF"
+		(property "Value" "18pF"
 			(at 212.598 242.062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55187,7 +55940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 212.09 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -55198,7 +55951,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 212.09 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -55209,7 +55962,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 212.09 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -55341,6 +56094,7 @@
 		)
 		(property "Value" "GND"
 			(at 213.36 85.0899 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -55857,7 +56611,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 250.19 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -55868,7 +56622,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 250.19 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -55879,7 +56633,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 250.19 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -56450,7 +57204,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 269.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -56461,7 +57215,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 269.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -56472,7 +57226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 269.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -56520,7 +57274,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24pF"
+		(property "Value" "22pF"
 			(at 194.056 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56564,7 +57318,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" ""
 			(at 193.04 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -56575,7 +57329,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" ""
 			(at 193.04 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -56586,7 +57340,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" ""
 			(at 193.04 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -57226,7 +57980,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 241.3 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -57237,7 +57991,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 241.3 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -57248,7 +58002,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 241.3 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -58737,7 +59491,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 88.9 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -58748,7 +59502,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 88.9 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -58759,7 +59513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 88.9 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -59284,7 +60038,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 241.3 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -59295,7 +60049,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 241.3 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -59306,7 +60060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 241.3 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -59685,7 +60439,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 241.3 113.03 0)
+		(at 195.58 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -59694,9 +60448,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ea68d65e-8e83-4e64-bb29-1345fcf0b4fa")
-		(property "Reference" "#PWR051"
-			(at 241.3 116.84 0)
+		(uuid "ea761d19-656c-44f6-9650-18fd2bf7d750")
+		(property "Reference" "#PWR045"
+			(at 195.58 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59707,7 +60461,8 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 241.3 107.95 0)
+			(at 195.58 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -59717,7 +60472,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 113.03 0)
+			(at 195.58 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59728,7 +60483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 113.03 0)
+			(at 195.58 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59739,7 +60494,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 241.3 113.03 0)
+			(at 195.58 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59750,12 +60505,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "72f82d9b-dbed-4642-93b5-b13ee01c4f63")
+			(uuid "9eb5ada8-5d53-4959-9c0b-517eb6819ca7")
 		)
 		(instances
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
-					(reference "#PWR051")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -60136,6 +60891,140 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "L14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LCSC:1N5819HW")
+		(at 344.17 29.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec04cbd0-fcef-480e-a674-0cd841b7e239")
+		(property "Reference" "D11"
+			(at 344.424 35.052 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N5819HW"
+			(at 344.424 32.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407091538_DOWO-1N5819HW_C27636106.pdf"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C27636106"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N5819HW"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "DOWO"
+			(at 344.17 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2289457-ff61-462b-b094-f3e56c6a6bed")
+		)
+		(pin "2"
+			(uuid "ede74e15-d5e5-4ed3-b073-8428e216a77c")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -60592,7 +61481,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2-10pF"
+		(property "Value" "3-10pF"
 			(at 182.626 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61297,6 +62186,87 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 344.17 25.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4c153f4-c740-4f5d-bf95-f2827c04c67c")
+		(property "Reference" "R24"
+			(at 342.646 23.114 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47K"
+			(at 342.392 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 344.17 27.178 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 344.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 344.17 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bef5477-3fc6-4f24-b74f-257a62595cd5")
+		)
+		(pin "2"
+			(uuid "4ce23e36-b9d3-44d1-8bb4-b03c60d9933c")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -62128,6 +63098,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 187.96 163.83 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f84dc3f5-ecc0-4942-b472-1205f5e6eb21")
+		(property "Reference" "C142"
+			(at 192.532 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 191.262 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 186.9948 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 187.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d18da300-d97b-4aa6-9852-4d30002dbe2b")
+		)
+		(pin "1"
+			(uuid "33cc24ee-ed33-477c-a0be-182907c13e95")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "C142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 131.5823 193.1858 0)
 		(unit 1)
@@ -62450,6 +63534,86 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 29.21 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa62f8ca-f8ea-4b4a-baf4-5ef3382da1f7")
+		(property "Reference" "#PWR044"
+			(at 29.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.2099 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55d7a4da-2bd1-49bf-a01c-abd63b191d3c")
+		)
+		(instances
+			(project "veffy"
+				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 283.21 245.11 0)
 		(unit 1)
 		(body_style 1)
@@ -62522,83 +63686,6 @@
 			(project "veffy"
 				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
 					(reference "#PWR0148")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 185.42 160.02 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fb135905-f715-4570-afb0-8d7c18b88bc5")
-		(property "Reference" "#PWR045"
-			(at 185.42 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 188.468 162.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 185.42 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "673c7ac8-f80f-46b2-89c2-5370259e8822")
-		)
-		(instances
-			(project "veffy"
-				(path "/a4a921cd-bed4-4c43-940c-649e397b4b90"
-					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -62747,7 +63834,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 382.27 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -62758,7 +63845,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 382.27 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -62769,7 +63856,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 382.27 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -63054,7 +64141,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14858"
+		(property "LCSC" ""
 			(at 135.89 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -63065,7 +64152,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C101JB8NNNC"
+		(property "MPN" ""
 			(at 135.89 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -63076,7 +64163,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
+		(property "Manufacturer" ""
 			(at 135.89 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -63168,7 +64255,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" ""
 			(at 286.6561 27.3504 0)
 			(hide yes)
 			(show_name no)
@@ -63179,7 +64266,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1801T5E"
+		(property "MPN" ""
 			(at 286.6561 27.3504 0)
 			(hide yes)
 			(show_name no)
@@ -63190,7 +64277,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" ""
 			(at 286.6561 27.3504 0)
 			(hide yes)
 			(show_name no)
@@ -63568,7 +64655,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "10.245MHz"
 			(at 171.196 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63579,7 +64666,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_HC49-4H_Vertical"
 			(at 175.26 92.71 0)
 			(hide yes)
 			(show_name no)

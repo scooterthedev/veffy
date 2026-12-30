@@ -1,9 +1,19 @@
 {
   "docs": [
     {
-      "docId": "e3d0e411-bf67-4d64-987e-4e48a04bdf89",
-      "docType": "kicad_pcb",
-      "path": "_autosave-veffy.kicad_pcb"
+      "docId": "b74f2790-a8e4-4c48-ac6e-7c2cd911315a",
+      "docType": "symbol_lib",
+      "path": "collab-libs/LCSC.kicad_sym"
+    },
+    {
+      "docId": "dc87a8f8-ba58-4571-abd8-349e558da295",
+      "docType": "footprint",
+      "path": "collab-libs/LCSC.pretty/L0805.kicad_mod"
+    },
+    {
+      "docId": "b3e3a0e2-ebf7-4c1c-b566-d9ed86dbd406",
+      "docType": "lib_table",
+      "path": "fp-lib-table"
     },
     {
       "docId": "bdda5cec-7b0b-4119-bc7a-c4406880f400",
