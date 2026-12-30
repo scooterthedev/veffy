@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LCSC") (type "KiCad") (uri "${KIPRJMOD}/collab-libs/LCSC.pretty") (options "") (descr "Vendor parts (LCSC, Mouser, DigiKey, Farnell) placed from Junction"))
+)
