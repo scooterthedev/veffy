@@ -9931,6 +9931,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_Push_1_1")
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
@@ -24692,7 +24857,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_901-144_Vertical"
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 			(at 41.91 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -28736,7 +28901,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_MEC_5G")
+		(lib_id "Switch:SW_Push")
 		(at 131.5823 188.1058 90)
 		(unit 1)
 		(body_style 1)
@@ -28769,7 +28934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
 			(at 126.5023 188.1058 0)
 			(hide yes)
 			(show_name no)
@@ -28791,7 +28956,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5G single pole normally-open tactile switch"
+		(property "Description" "Push button switch, generic, two pins"
 			(at 131.5823 188.1058 0)
 			(hide yes)
 			(show_name no)
@@ -28807,12 +28972,6 @@
 		)
 		(pin "2"
 			(uuid "4dfe37cb-8f8c-435f-916c-3d983f880734")
-		)
-		(pin "3"
-			(uuid "ea34e71a-6607-4a64-aa5f-60f5b0753efb")
-		)
-		(pin "4"
-			(uuid "379d07f7-af27-4fec-908c-562f8afec74f")
 		)
 		(instances
 			(project "veffy"
@@ -40893,7 +41052,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_MEC_5G")
+		(lib_id "Switch:SW_Push")
 		(at 133.3672 204.8993 90)
 		(unit 1)
 		(body_style 1)
@@ -40926,7 +41085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
 			(at 128.2872 204.8993 0)
 			(hide yes)
 			(show_name no)
@@ -40948,7 +41107,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5G single pole normally-open tactile switch"
+		(property "Description" "Push button switch, generic, two pins"
 			(at 133.3672 204.8993 0)
 			(hide yes)
 			(show_name no)
@@ -40964,12 +41123,6 @@
 		)
 		(pin "2"
 			(uuid "31c10f32-ab25-4e6f-9388-34b178d42d3d")
-		)
-		(pin "3"
-			(uuid "05b61320-afb4-4b76-bc67-42402d3d32bf")
-		)
-		(pin "4"
-			(uuid "4d319a47-d9d8-4a38-8449-83caebac5697")
 		)
 		(instances
 			(project "veffy"
@@ -52015,7 +52168,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_MEC_5G")
+		(lib_id "Switch:SW_Push")
 		(at 15.24 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -52048,7 +52201,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
 			(at 15.24 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -52070,7 +52223,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5G single pole normally-open tactile switch"
+		(property "Description" "Push button switch, generic, two pins"
 			(at 15.24 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -52086,12 +52239,6 @@
 		)
 		(pin "2"
 			(uuid "22cb0488-bf12-43d9-ab8a-8e740eb7ebc2")
-		)
-		(pin "3"
-			(uuid "83ad92c9-58c5-4ea9-b422-5fd0176e327b")
-		)
-		(pin "4"
-			(uuid "b5097a13-c1a2-4500-8c78-efd93b16bd9a")
 		)
 		(instances
 			(project "veffy"
